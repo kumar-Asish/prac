@@ -1,0 +1,70 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  
+  body {
+    overflow-x: hidden;
+  }
+  
+  /* HERO */
+  .hero {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+  }
+  
+  /* PARALLAX LAYERS */
+  .layer {
+    position: absolute;
+    width: 100%;
+    height: 120%;
+    top: 0;
+    left: 0;
+  }
+  
+  .layer-back {
+    background: linear-gradient(to right, #a18cd1, #fbc2eb);
+    z-index: 1;
+  }
+  
+  .layer-middle {
+    background: rgba(0, 0, 255, 0.2);
+    z-index: 2;
+  }
+  
+  .layer-front {
+    background: rgba(255, 255, 255, 0.2);
+    z-index: 3;
+  }
+  
+  /* CONTENT */
+  .content {
+    position: relative;
+    z-index: 4;
+    text-align: center;
+    top: 40%;
+    transform: translateY(-50%);
+    color: #333;
+  }
+  
+  .content h1 {
+    font-size: 3rem;
+  }
+  
+  .content p {
+    font-size: 1.2rem;
+  }
+  
+  /* NORMAL SECTIONS */
+  .section {
+    padding: 100px 20px;
+    text-align: center;
+  }
+  
+  .dark {
+    background: #111;
+    color: white;
+  }

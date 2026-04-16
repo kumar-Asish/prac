@@ -1,0 +1,15 @@
+{
+  "name": "backendithasish",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "type":"module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "asish kumar bera",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
